@@ -1,0 +1,15 @@
+/Users/elizavetarabirokh/Desktop/PROJECTS/Uni/KDPZ - LABS/lab4/RestaurantApp/bin/Debug/net9.0/RestaurantApp
+/Users/elizavetarabirokh/Desktop/PROJECTS/Uni/KDPZ - LABS/lab4/RestaurantApp/bin/Debug/net9.0/RestaurantApp.deps.json
+/Users/elizavetarabirokh/Desktop/PROJECTS/Uni/KDPZ - LABS/lab4/RestaurantApp/bin/Debug/net9.0/RestaurantApp.runtimeconfig.json
+/Users/elizavetarabirokh/Desktop/PROJECTS/Uni/KDPZ - LABS/lab4/RestaurantApp/bin/Debug/net9.0/RestaurantApp.dll
+/Users/elizavetarabirokh/Desktop/PROJECTS/Uni/KDPZ - LABS/lab4/RestaurantApp/bin/Debug/net9.0/RestaurantApp.pdb
+/Users/elizavetarabirokh/Desktop/PROJECTS/Uni/KDPZ - LABS/lab4/RestaurantApp/obj/Debug/net9.0/RestaurantApp.GeneratedMSBuildEditorConfig.editorconfig
+/Users/elizavetarabirokh/Desktop/PROJECTS/Uni/KDPZ - LABS/lab4/RestaurantApp/obj/Debug/net9.0/RestaurantApp.AssemblyInfoInputs.cache
+/Users/elizavetarabirokh/Desktop/PROJECTS/Uni/KDPZ - LABS/lab4/RestaurantApp/obj/Debug/net9.0/RestaurantApp.AssemblyInfo.cs
+/Users/elizavetarabirokh/Desktop/PROJECTS/Uni/KDPZ - LABS/lab4/RestaurantApp/obj/Debug/net9.0/RestaurantApp.csproj.CoreCompileInputs.cache
+/Users/elizavetarabirokh/Desktop/PROJECTS/Uni/KDPZ - LABS/lab4/RestaurantApp/obj/Debug/net9.0/RestaurantApp.sourcelink.json
+/Users/elizavetarabirokh/Desktop/PROJECTS/Uni/KDPZ - LABS/lab4/RestaurantApp/obj/Debug/net9.0/RestaurantApp.dll
+/Users/elizavetarabirokh/Desktop/PROJECTS/Uni/KDPZ - LABS/lab4/RestaurantApp/obj/Debug/net9.0/refint/RestaurantApp.dll
+/Users/elizavetarabirokh/Desktop/PROJECTS/Uni/KDPZ - LABS/lab4/RestaurantApp/obj/Debug/net9.0/RestaurantApp.pdb
+/Users/elizavetarabirokh/Desktop/PROJECTS/Uni/KDPZ - LABS/lab4/RestaurantApp/obj/Debug/net9.0/RestaurantApp.genruntimeconfig.cache
+/Users/elizavetarabirokh/Desktop/PROJECTS/Uni/KDPZ - LABS/lab4/RestaurantApp/obj/Debug/net9.0/ref/RestaurantApp.dll
